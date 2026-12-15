@@ -78,6 +78,12 @@
 
 本系统前端为静态页面，未使用前端框架，页面之间通过超链接跳转，数据由后端模板或接口直接渲染。
 
+## 界面截图
+
+[![演示视频 00:31](https://raw.githubusercontent.com/shiyecoder/project-showcase/6d930672c55237ec0a916b5a9e23ee1d4687b75d/assets/project-details/a-039/01.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/6d930672c55237ec0a916b5a9e23ee1d4687b75d/assets/project-details/a-039/01.jpg)
+
+图片来自演示视频截帧。
+
 ### 演示视频
 
 原项目包含演示视频。联系时发送「领取项目 A-039」，可一并询问对应视频。
